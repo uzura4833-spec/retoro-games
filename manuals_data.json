@@ -17,12 +17,11 @@
     "PCエンジン Huカード",
     "PCエンジン CD-ROM2",
     "PCエンジン SuperCD-ROM2",
-    "セガサターン",
     "PCエンジン SuperGraphics",
-    "PlayStation Portable",
-    "プレイステーション２",
     "ファミリーコンピュータ",
     "ファミリーコンピュータ ディスクシステム",
+    "スーパーファミコン",
+    "PlayStation Portable",
     "プレイステーション"
   ],
   "ファミリーコンピュータ": {
@@ -12848,6 +12847,24 @@
         "E:/サムネ/SFC サムネ/GRADIUS 3/説明書/スクリーンショット (2035).webp",
         "E:/サムネ/SFC サムネ/GRADIUS 3/説明書/スクリーンショット (2036).webp"
       ]
+    },
+    "かまいたちの夜": {
+      "romaji": "kamaitachi no yoru",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223512.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223516.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223520.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223524.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223528.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223532.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223535.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223539.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223543.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223546.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223550.webp",
+        "E:/サムネ/SFC サムネ/Kamaitachi no Yoru/説明書/20211111223554.webp"
+      ]
     }
   },
   "PCエンジン Huカード": {
@@ -18267,6 +18284,56 @@
         "E:/サムネ/PS サムネ/Clock Tower - The First Fear/説明書/ClockTower009-1024x510.webp",
         "E:/サムネ/PS サムネ/Clock Tower - The First Fear/説明書/ClockTower010-1024x510.webp"
       ]
+    },
+    "ミスト": {
+      "romaji": "myst",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST001-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST002-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST003-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST004-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST005-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST006-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST007-1024x510.webp",
+        "E:/サムネ/PS サムネ/MYST/説明書/MYST008-1024x510.webp"
+      ]
+    },
+    "チョロQ": {
+      "romaji": "choro q",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092250.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092501.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092542.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092629.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092714.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092754.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092835.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122092918.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122093002.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122093046.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122093128.webp",
+        "E:/サムネ/PS サムネ/Choro Q/説明書を開く/IMG_20261122093220.webp"
+      ]
+    },
+    "チョコボレーシング 幻界へのロード": {
+      "romaji": "chocobo racing genkai e no road",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154353.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154541.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154626.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154715.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154759.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154843.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122154926.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155010.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155106.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155211.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155433.webp",
+        "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155526.webp"
+      ]
     }
   },
   "プレイステーション２": {
@@ -19219,6 +19286,170 @@
         "E:/サムネ/PS2 サムネ/Onimusha 3/説明書/１１８.webp",
         "E:/サムネ/PS2 サムネ/Onimusha 3/説明書/１１９.webp"
       ]
+    },
+    "かまいたちの夜2 監獄島のわらべ唄": {
+      "romaji": "kamaitachi no yoru 2",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204226.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204515.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204544.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204634.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204720.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204820.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114204943.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205050.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205147.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205234.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205321.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205536.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114205912.webp",
+        "E:/サムネ/PS2 サムネ/Kamaitachi no Yoru 2/説明書/IMG_20261114210005.webp"
+      ]
+    },
+    "イヴ・バーストエラー・プラス": {
+      "romaji": "",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117091548.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117091642.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117091803.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117091853.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117091942.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092024.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092046.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092225.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092319.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092504.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117092558.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117094938.webp",
+        "E:/サムネ/PS2 サムネ/Eve Burst Error Plus/説明書/IMG_20261117095031.webp"
+      ]
+    },
+    "7 モールモースの騎兵隊": {
+      "romaji": "seven - molmorth no kiheitai",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003131.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003251.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003340.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003451.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003541.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003630.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003720.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003813.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003901.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122003949.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004051.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004141.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004233.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004321.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004409.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004458.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004546.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004646.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004811.webp",
+        "E:/サムネ/PS2 サムネ/Seven - Molmorth no Kiheitai/説明書/IMG_20261122004912.webp"
+      ]
+    },
+    "無双OROCHI": {
+      "romaji": "musou orochi",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123092730.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123092938.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093023.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093113.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093201.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093502.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093549.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093638.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093722.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093811.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123093911.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094000.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094047.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094133.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094219.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094316.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094401.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094447.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094527.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094618.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094705.webp",
+        "E:/サムネ/PS2 サムネ/Musou OROCHI/説明書/IMG_20261123094757.webp"
+      ]
+    },
+    "戦国無双2": {
+      "romaji": "sengoku musou 2",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123095524.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123095636.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123095724.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123095816.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123095905.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100023.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100626.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100715.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100758.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100843.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123100931.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123101010.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123101058.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123101134.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123102805.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123102850.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103018.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103145.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103235.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103326.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103417.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou 2/説明書/IMG_20261123103536.webp"
+      ]
+    },
+    "戦国無双": {
+      "romaji": "sengoku musou",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123142859.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123142948.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123143050.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123143132.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123154015.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123161925.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162019.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162107.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162231.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162320.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162410.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162540.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162624.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162704.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162754.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162838.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123162943.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163028.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163113.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163218.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163259.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163343.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163424.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163527.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163644.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163728.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163848.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123163931.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164052.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164138.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164224.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164308.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164353.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164439.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164554.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164640.webp",
+        "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164719.webp"
+      ]
     }
   },
   "PlayStation Portable": {
@@ -19909,6 +20140,44 @@
         "E:/サムネ/PSP サムネ/Steins;Gate/説明書/IMG_20261010102002.webp"
       ],
       "direction": "lr"
+    },
+    "ゴッドイーター２": {
+      "romaji": "god eater 2",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121180557.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121180716.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121180837.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121180922.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121221321.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121221425.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121221551.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121221709.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121221758.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222015.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222121.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222252.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222343.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222610.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222658.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222742.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222822.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222904.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121222948.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223031.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223224.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223309.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223407.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223512.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223615.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223701.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223750.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223838.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121223921.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121224001.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121224043.webp",
+        "E:/サムネ/PSP サムネ/GOD EATER 2/説明書/IMG_20261121224126.webp"
+      ]
     }
   },
   "ファミリーコンピュータ ディスクシステム": {
@@ -20136,6 +20405,35 @@
         "E:/サムネ/SS サムネ/GAMEWARE3/説明書/IMG_20261022204209.webp"
       ],
       "direction": "lr"
+    },
+    "サクラ大戦": {
+      "romaji": "sakura taisen",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122213737.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122213909.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122213958.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214100.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214149.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214302.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214358.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214444.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214530.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214621.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214713.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214803.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214851.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122214936.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215023.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215108.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215212.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215254.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215340.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215430.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215537.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215645.webp",
+        "E:/サムネ/SS サムネ/Sakura Taisen/説明書/IMG_20261122215751.webp"
+      ]
     }
   }
 }
