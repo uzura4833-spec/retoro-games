@@ -14,15 +14,15 @@
     "ファミリーコンピュータ ディスクシステム"
   ],
   "_closed_consoles": [
-    "PCエンジン Huカード",
     "PCエンジン CD-ROM2",
     "PCエンジン SuperCD-ROM2",
     "PCエンジン SuperGraphics",
-    "ファミリーコンピュータ",
-    "ファミリーコンピュータ ディスクシステム",
     "スーパーファミコン",
+    "セガサターン",
     "PlayStation Portable",
-    "プレイステーション"
+    "プレイステーション",
+    "ファミリーコンピュータ",
+    "ファミリーコンピュータ ディスクシステム"
   ],
   "ファミリーコンピュータ": {
     "悪魔城伝説": {
@@ -4693,6 +4693,110 @@
         "E:/サムネ/FC サムネ/Obake no Q Tarou - Wanwan Panic/説明書/20230717081153.webp",
         "E:/サムネ/FC サムネ/Obake no Q Tarou - Wanwan Panic/説明書/20230717081156.webp",
         "E:/サムネ/FC サムネ/Obake no Q Tarou - Wanwan Panic/説明書/20231112203140.webp"
+      ]
+    },
+    "ちゃっくんぽっぷ": {
+      "romaji": "chack'n pop",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0000.webp",
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0001_0002.webp",
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0003_0004.webp",
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0005_0006.webp",
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0007_0008.webp",
+        "E:/サムネ/FC サムネ/Chack'n Pop/説明書/0009_0010.webp"
+      ]
+    },
+    "ファミコンウォーズ": {
+      "romaji": "famicom wars",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183515.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183519.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183523.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183527.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183531.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183535.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183539.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183543.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183547.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183551.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183555.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183558.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183602.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183606.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183610.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183614.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183618.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183622.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183626.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183629.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183633.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183637.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183641.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183645.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183649.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183653.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183657.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183701.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183705.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183708.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183712.webp",
+        "E:/サムネ/FC サムネ/Famicom Wars/説明書/20230821183716.webp"
+      ]
+    },
+    "ディジャブ 悪魔は本当にやって来た": {
+      "romaji": "deja vu - akumu wa hontou ni yatte kita",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0000.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0001_0002.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0003_0004.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0005_0006.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0007_0008.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0009_0010.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0011_0012.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0013_0014.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0015_0016.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0017_0018.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0019_0020.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0021_0022.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0023_0024.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0025_0026.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0027_0028.webp",
+        "E:/サムネ/FC サムネ/Deja Vu - Akumu wa Hontou ni Yatte Kita/説明書/0029_0030.webp"
+      ]
+    },
+    "バイナリィランド": {
+      "romaji": "binary land",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807004958.webp",
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807005001.webp",
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807005004.webp",
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807005008.webp",
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807005011.webp",
+        "E:/サムネ/FC サムネ/Binary Land/説明書/20260807005014.webp"
+      ]
+    },
+    "フラッピー": {
+      "romaji": "flappy",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Flappy/説明書/0000.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0001_0002.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0003_0004.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0005_0006.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0007_0008.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0009_0010.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0011_0012.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0013_0014.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0015_0016.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0017_0018.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0019_0020.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0021_0022.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0023_0024.webp",
+        "E:/サムネ/FC サムネ/Flappy/説明書/0025_0026.webp"
       ]
     }
   },
@@ -15846,6 +15950,36 @@
         "E:/サムネ/PCE サムネ/Ordyne/説明書/3893_3894.webp"
       ],
       "direction": "lr"
+    },
+    "麻雀学園 東間宗四郎登場": {
+      "romaji": "mahjong gakuen touma soushirou toujou",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172426.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172431.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172436.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172442.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172447.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172452.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172457.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172502.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172507.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172513.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172517.webp",
+        "E:/サムネ/PCE サムネ/Mahjong Gakuen Touma Soushirou Toujou/説明書/20220715172522.webp"
+      ]
+    },
+    "ダンジョンエクスプローラー": {
+      "romaji": "dungeon explorer",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/0006_0000.webp",
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/jp_Dungeon_0001.webp",
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/jp_Dungeon_0002.webp",
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/jp_Dungeon_0003.webp",
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/jp_Dungeon_0004.webp",
+        "E:/サムネ/PCE サムネ/Dungeon Explorer/説明書/jp_Dungeon_0005.webp"
+      ]
     }
   },
   "PCエンジン CD-ROM2": {
@@ -18334,6 +18468,56 @@
         "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155433.webp",
         "E:/サムネ/PS サムネ/Chocobo Racing Genkai e no Road/説明書/IMG_20261122155526.webp"
       ]
+    },
+    "テイルズ・オブ・エターニア": {
+      "romaji": "tales of eternia",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia001-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia002-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia003-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia004-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia005-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia006-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia007-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia008-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia009-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia010-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia011-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia012-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia013-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia014-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia015-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia016-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia017-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia018-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia019-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia020-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia021-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia022-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia023-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia024-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia025-1024x509.webp",
+        "E:/サムネ/PS サムネ/TALES OF ETERNIA/説明書/talesofeternia026-1024x509.webp"
+      ]
+    },
+    "アナザー・マインド": {
+      "romaji": "another mind",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind001-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind002-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind003-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind004-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind005-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind006-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind007-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind008-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind009-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind010-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind011-1024x510.webp",
+        "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind012-1024x510.webp"
+      ]
     }
   },
   "プレイステーション２": {
@@ -19450,6 +19634,194 @@
         "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164640.webp",
         "E:/サムネ/PS2 サムネ/Sengoku Musou/説明書/IMG_20261123164719.webp"
       ]
+    },
+    "グランツーリスモ４": {
+      "romaji": "granturismo 4",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0000.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0001_0002.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0003_0004.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0005_0006.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0007_0008.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0009_0010.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0011_0012.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0013_0014.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0015_0016.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0017_0018.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0019_0020.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0021_0022.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0023_0024.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0025_0026.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0027_0028.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0029_0030.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0031_0032.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0033_0034.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0035_0036.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0037_0038.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0039_0040.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0041_0042.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0043_0044.webp",
+        "E:/サムネ/PS2 サムネ/GranTurismo 4/説明書/0045_0046.webp"
+      ]
+    },
+    "テイルズ・オブ・リバース": {
+      "romaji": "tales of rebirth",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125095720.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125095858.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125095952.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125100045.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110554.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110641.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110723.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110807.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110852.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125110935.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111019.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111105.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111229.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111329.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111432.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111515.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111618.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111718.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111829.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125111932.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112023.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112116.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112207.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112253.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112414.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112532.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112635.webp",
+        "E:/サムネ/PS2 サムネ/Tales of Rebirth/説明書/IMG_20261125112741.webp"
+      ]
+    },
+    "ことばのパズル もじぴったん": {
+      "romaji": "kotoba no puzzle - mojipittan",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126094958.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126095125.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126095223.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126095313.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126095910.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126100206.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126100249.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126100338.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126100425.webp",
+        "E:/サムネ/PS2 サムネ/Kotoba no Puzzle - Mojipittan/説明書/IMG_20261126100511.webp"
+      ]
+    },
+    "ボンバーマンランド3": {
+      "romaji": "bomberman land 3",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126182739.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126182850.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126182933.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183021.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183106.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183152.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183234.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183318.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183401.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183442.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183528.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183612.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183653.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183732.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183813.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183903.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126183946.webp",
+        "E:/サムネ/PS2 サムネ/Bomberman Land 3/説明書/IMG_20261126184027.webp"
+      ]
+    },
+    "エターナルリング": {
+      "romaji": "eternal ring",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220017.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220114.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220155.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220235.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220332.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220414.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220453.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220640.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220724.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220808.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220849.webp",
+        "E:/サムネ/PS2 サムネ/Eternal Ring/説明書/IMG_20261126220933.webp"
+      ]
+    },
+    "ドラゴンボールZ": {
+      "romaji": "dragon ball z",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126221444.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126221532.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126221612.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126221931.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222340.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222451.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222544.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222807.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222851.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126222932.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126223024.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z/説明書/IMG_20261126223118.webp"
+      ]
+    },
+    "決戦": {
+      "romaji": "kessen",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127162433.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127162557.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127162749.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127164911.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127165021.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127165119.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127165326.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127170408.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127170606.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127171916.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127172039.webp",
+        "E:/サムネ/PS2 サムネ/Kessen/説明書/IMG_20261127172130.webp"
+      ]
+    },
+    "真・三國無双4": {
+      "romaji": "shin sangoku musou 4",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128213332.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128213840.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128213956.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214059.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214226.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214440.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214642.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214739.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128214831.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215030.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215251.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215341.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215428.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215514.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215607.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215659.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215750.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215847.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128215937.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220023.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220120.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220226.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220320.webp",
+        "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220614.webp"
+      ]
     }
   },
   "PlayStation Portable": {
@@ -20236,6 +20608,36 @@
         "E:/サムネ/FDSサムネ/Kieta Princess/説明書/Kieta Princess [IMA-KIE](FDS)(JP) -Manual(600DPI)_0094.webp"
       ],
       "direction": "lr"
+    },
+    "愛戦士ニコル": {
+      "romaji": "ai senshi nicol",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0000.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0001_0002.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0003_0004.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0005_0006.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0007_0008.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0009_0010.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0011_0012.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0013_0014.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0015_0016.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0017_0018.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0019_0020.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0021_0022.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0023_0024.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0025_0026.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0027_0028.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0029_0030.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0031_0032.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0033_0034.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0035_0036.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0037_0038.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0039_0040.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0041_0042.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0043_0044.webp",
+        "E:/サムネ/FDSサムネ/Ai Senshi Nicol/説明書/0045_0046.webp"
+      ]
     }
   },
   "セガサターン": {
