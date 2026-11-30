@@ -21,7 +21,6 @@
     "セガサターン",
     "PlayStation Portable",
     "プレイステーション",
-    "ファミリーコンピュータ",
     "ファミリーコンピュータ ディスクシステム"
   ],
   "ファミリーコンピュータ": {
@@ -4797,6 +4796,24 @@
         "E:/サムネ/FC サムネ/Flappy/説明書/0021_0022.webp",
         "E:/サムネ/FC サムネ/Flappy/説明書/0023_0024.webp",
         "E:/サムネ/FC サムネ/Flappy/説明書/0025_0026.webp"
+      ]
+    },
+    "頭脳戦艦ガル": {
+      "romaji": "zunou senkan galg",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152540.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152624.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152630.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152636.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152644.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152651.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152656.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152703.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152709.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152716.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152726.webp",
+        "E:/サムネ/FC サムネ/Zunou Senkan Galg/説明書/20211026152739.webp"
       ]
     }
   },
@@ -16226,6 +16243,20 @@
         "E:/サムネ/PCE サムネ/Tengai Makyou - ZIRIA/説明書/3877_3878.webp"
       ],
       "direction": "lr"
+    },
+    "らんま1/2 とらわれの花嫁": {
+      "romaji": "ranma 1-2 toraware no hanayome",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/0012_0004.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0005.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0006.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0007.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0008.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0009.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0010.webp",
+        "E:/サムネ/PCE サムネ/Ranma 1-2 Toraware no Hanayome/説明書/IMG_20210412_0011.webp"
+      ]
     }
   },
   "PCエンジン SuperCD-ROM2": {
@@ -18518,6 +18549,54 @@
         "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind011-1024x510.webp",
         "E:/サムネ/PS サムネ/Another Mind/説明書/AnotherMind012-1024x510.webp"
       ]
+    },
+    "ダービースタリオン": {
+      "romaji": "derbystallion",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/0000.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0004.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0005.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0006.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0007.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0008.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0009.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0010.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0011.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/Image_20241030_0012.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130215221.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130215614.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130215726.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130215848.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130215945.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130220038.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130220159.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130220209.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130220756.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130220948.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130221223.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130221654.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222037.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222157.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222329.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222521.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222656.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222808.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130222921.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223038.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223157.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223323.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223446.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223559.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223711.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130223913.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130224048.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130224413.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130224539.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130224645.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130224750.webp",
+        "E:/サムネ/PS サムネ/DERBYSTALLION/説明書/IMG_20261130225102.webp"
+      ]
     }
   },
   "プレイステーション２": {
@@ -19821,6 +19900,74 @@
         "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220226.webp",
         "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220320.webp",
         "E:/サムネ/PS2 サムネ/Shin Sangoku Musou 4/説明書/IMG_20261128220614.webp"
+      ]
+    },
+    "ドラゴンボールZ2": {
+      "romaji": "dragon ball z2",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129083533.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129083717.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129083807.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129084730.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085240.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085338.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085418.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085502.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085543.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085626.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085711.webp",
+        "E:/サムネ/PS2 サムネ/Dragon Ball Z2/説明書/IMG_20261129085829.webp"
+      ]
+    },
+    "ファンタビジョン": {
+      "romaji": "fantavision",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130111742.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130111845.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130111952.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112104.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112155.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112248.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112334.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112432.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112523.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112647.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112748.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130112920.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113012.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113103.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113255.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113343.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113508.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113604.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113723.webp",
+        "E:/サムネ/PS2 サムネ/Fantavision/説明書/IMG_20261130113804.webp"
+      ]
+    },
+    "決戦2": {
+      "romaji": "kessen ii",
+      "direction": "lr",
+      "pages": [
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130232449.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130232708.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130232810.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130232938.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233102.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233207.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233555.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233645.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233741.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233829.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130233924.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130234028.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130234114.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130234157.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130234253.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130234700.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130235221.webp",
+        "E:/サムネ/PS2 サムネ/Kessen II/説明書/IMG_20261130235528.webp"
       ]
     }
   },
